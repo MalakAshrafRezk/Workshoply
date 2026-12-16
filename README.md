@@ -20,72 +20,17 @@ information synchronized.
 
 ## Team Members
 
-  ------------------------------------------------------------------------
-  No.               Full Name         Student ID        Main Contribution
-  ----------------- ----------------- ----------------- ------------------
-  1                 Maii Walid        2406247754        Database and
-                    Mohamed Abdelgwad                   Workshop Data:
-                    ElAhmer                             MongoDB models,
-                                                        schemas,
-                                                        validation, sample
-                                                        workshop data, and
-                                                        database seeding.
+## Team Members
 
-  2                 Hamsa Ihab        2406244140        Workshops Listing
-                    Mohamed Khairy                      and Workshops API:
-                    Abd El Aziz                         workshop browsing,
-                                                        search, category
-                                                        filtering,
-                                                        sorting, and
-                                                        workshop-related
-                                                        API integration.
-
-  3                 Malak Ashraf Rezk 2406244711        Registration
-                    Adam Ahmed                          System and Booking
-                                                        API: booking
-                                                        forms,
-                                                        registration
-                                                        validation, seat
-                                                        reservation, and
-                                                        booking-related
-                                                        backend logic.
-
-  4                 Farah Ibrahim     2406247746        Landing Page and
-                    Ahmed Ibrahim                       API Integration:
-                                                        homepage
-                                                        implementation,
-                                                        theme switching,
-                                                        featured
-                                                        workshops, and
-                                                        dynamic API
-                                                        integration.
-
-  5                 Nourhan Essam     2406249584        Workshop Details
-                    Abdelrazek Ali                      and Booking
-                    Morsy                               Integration:
-                                                        workshop details
-                                                        display and
-                                                        connecting the
-                                                        booking form to
-                                                        the backend API.
-
-  6                 Hla Essam Abo     2406242151        Workshop
-                    Elwafa Aly                          Management: admin
-                                                        management page,
-                                                        workshop creation,
-                                                        editing, deletion,
-                                                        and management
-                                                        interface
-                                                        integration.
-
-    7             Menna Emad Eldin  2406248838        My Bookings and
-                    Anwar Abdo                          Integration &
-                                                        Testing:
-                                                        displaying user
-                                                        bookings, booking
-                                                        cancellation, API
-                                                        tests, and project
-                                                        documentation.
+| No. | Full Name | Student ID | Main Contribution |
+|---|---|---|---|
+| 1 | Maii Walid Mohamed Abdelgwad ElAhmer | 2406247754 | **Frontend:** Workshop Cards, Featured Workshops section, workshop images and data, and consistent page styling. **Backend:** Workshop and Registration models, database schemas and validation, 12 sample workshops, database seeding, and database configuration. |
+| 2 | Hamsa Ihab Mohamed Khairy Abd El Aziz | 2406244140 | **Frontend:** Workshops listing page, workshop cards, search, category filtering, and responsive design. **Backend:** Workshops CRUD API, workshop retrieval, search, filtering, sorting, validation, and error handling. |
+| 3 | Malak Ashraf Rezk Adam Ahmed | 2406244711 | **Frontend:** Registration form, user input fields, seat selection, form validation, and booking feedback messages. **Backend:** Registration API, booking validation, seat availability checks, total price calculation, and seat updates for booking and cancellation. |
+| 4 | Farah Ibrahim Ahmed Ibrahim | 2406247746 | **Frontend:** Landing page implementation based on Figma, light/dark themes, responsive design, and navigation. **Backend Integration:** Dynamic Featured Workshops using Fetch API, loading and error states, and API data integration. |
+| 5 | Nourhan Essam Abdelrazek Ali Morsy | 2406249584 | **Frontend:** Workshop details page, workshop information display, and booking form interface. **Backend Integration:** Fetching workshop details by ID, connecting the booking form to the API, handling responses, and updating available seats. |
+| 6 | Hla Essam Abo Elwafa Aly | 2406242151 | **Frontend:** Admin management page, workshops table, Add/Edit forms, and management buttons. **Backend Integration:** Workshop CRUD operations using GET, POST, PUT, and DELETE APIs, validation, and success/error messages. |
+| 7 | Menna Emad Eldin Anwar Abdo | 2406248838 | **Frontend:** My Bookings page, booking cards/table, booking details, and cancellation button. **Backend Integration & Testing:** Fetching and displaying user bookings, booking cancellation, verifying seat restoration, end-to-end testing, and project documentation. |
   ------------------------------------------------------------------------
 
 ------------------------------------------------------------------------
