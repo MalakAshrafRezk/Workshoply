@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Manage Workshops | Workshoply</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Raleway:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/pages.css"></head>
+<body data-page="manage">
+<main class="wrap">
+  <section class="page-hero">
+    <span class="eyebrow">Manage</span>
+    <h1>Manage Workshops</h1>
+    <p>Add, edit or delete the workshops shown on the site. Changes are saved in the database.</p>
+  </section>
+  <div id="manage-gate"><p class="empty" id="manage-root-msg">Checking your account...</p></div>
+  <div id="manage-root" hidden>
+  <section class="m-panel">
+    <h2 id="mtitle">Add a workshop</h2>
+    <form id="wform" class="form m-grid" novalidate>
+      <label>Title<input name="title" type="text" required></label>
+      <label>Category<select name="category"></select></label>
+      <label>Instructor<input name="instructor" type="text" required></label>
+      <label>Date<input name="date" type="date" required></label>
+      <label>Time<input name="time" type="text" placeholder="10:00 AM"></label>
+      <label>Level<select name="level"></select></label>
+      <label>Price (EGP)<input name="price" type="number" min="0" required></label>
+      <label>Seats (capacity)<input name="seats" type="number" min="1" required></label>
+      <label class="wide">Image URL or path<input name="image" type="text" placeholder="https://... or assets/gallery/tech.png"></label>
+      <label class="wide">Description<textarea name="description" rows="3" required></textarea></label>
+      <label class="wide">What you will learn (one per line)<textarea name="learn" rows="4"></textarea></label>
+      <div class="wide m-actions"><button class="btn" id="msubmit" type="submit">Add workshop</button><button class="icon-btn" id="mcancel" type="button" hidden>Cancel edit</button></div>
+    </form>
+    <p id="mmsg" class="msg" aria-live="polite"></p>
+  </section>
+  <section class="m-panel">
+    <h2>All workshops</h2>
+    <div class="table-wrap"><table class="m-table"><thead><tr><th>Title</th><th>Category</th><th>Date</th><th>Price</th><th>Booked</th><th>Actions</th></tr></thead><tbody id="mbody"><tr><td colspan="6" class="empty">Loading...</td></tr></tbody></table></div>
+  </section>
+  <section class="m-panel">
+    <h2>All registrations</h2>
+    <div class="table-wrap"><table class="m-table"><thead><tr><th>Workshop</th><th>Name</th><th>Email</th><th>Phone</th><th>Seats</th><th>Total</th><th>Actions</th></tr></thead><tbody id="rbody"><tr><td colspan="7" class="empty">Loading...</td></tr></tbody></table></div>
+  </section>
+  </div>
+</main>
+<script src="js/api.js"></script>
+<script src="js/common.js"></script>
+</body>
+</html>
