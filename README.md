@@ -722,7 +722,7 @@ Example error response:
 ### 6. My Bookings
 
 #### Light Mode
-![My Bookings - Light Mode](screenshots/my-bookings-light.png)
+![My Bookings - Light Mode](screenshots/my-booking-light.png)
 
 #### Dark Mode
 ![My Bookings - Dark Mode](screenshots/my-bookings-dark.png)
