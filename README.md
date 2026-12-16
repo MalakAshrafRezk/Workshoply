@@ -20,8 +20,6 @@ information synchronized.
 
 ## Team Members
 
-## Team Members
-
 | No. | Full Name | Student ID | Main Contribution |
 |---|---|---|---|
 | 1 | Maii Walid Mohamed Abdelgwad ElAhmer | 2406247754 | **Frontend:** Workshop Cards, Featured Workshops section, workshop images and data, and consistent page styling. **Backend:** Workshop and Registration models, database schemas and validation, 12 sample workshops, database seeding, and database configuration. |
