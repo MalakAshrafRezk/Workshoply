@@ -666,74 +666,75 @@ Example error response:
 
 ------------------------------------------------------------------------
 
+
 ## Screenshots
 
-### Landing Page --- Light Mode
+### 1. Landing Page
 
-![Workshoply Landing Page - Light Mode](screenshots/landing-light.png)
+#### Light Mode
+![Landing Page - Light Mode](screenshots/landing-light.png)
 
-### Landing Page --- Dark Mode
+#### Dark Mode
+![Landing Page - Dark Mode](screenshots/landing-dark.png)
 
-![Workshoply Landing Page - Dark Mode](screenshots/landing-dark.png)
+---
 
-### Workshops Listing
+### 2. Workshops Listing
 
-  ---------------------------------------------------------------------------------
-  Light Mode                                Dark Mode
-  ----------------------------------------- ---------------------------------------
-  ![Workshops -                             ![Workshops -
-  Light](screenshots/workshops-light.png)   Dark](screenshots/workshops-dark.png)
+#### Light Mode
+![Workshops - Light Mode](screenshots/workshops-light.png)
 
-  ---------------------------------------------------------------------------------
+#### Dark Mode
+![Workshops - Dark Mode](screenshots/workshops-dark.png)
 
-### Workshop Details
+---
 
-  -----------------------------------------------------------------------------
-  Light Mode                              Dark Mode
-  --------------------------------------- -------------------------------------
-  ![Details -                             ![Details -
-  Light](screenshots/details-light.png)   Dark](screenshots/details-dark.png)
+### 3. Workshop Details
 
-  -----------------------------------------------------------------------------
+#### Light Mode
+![Workshop Details - Light Mode](screenshots/details-light.png)
 
-### Login and Register
+#### Dark Mode
+![Workshop Details - Dark Mode](screenshots/details-dark.png)
 
-  -------------------------------------------------------------------------
-  Light Mode                            Dark Mode
-  ------------------------------------- -----------------------------------
-  ![Login -                             ![Login -
-  Light](screenshots/login-light.png)   Dark](screenshots/login-dark.png)
+---
 
-  -------------------------------------------------------------------------
+### 4. Login Page
 
-  -------------------------------------------------------------------------------
-  Light Mode                               Dark Mode
-  ---------------------------------------- --------------------------------------
-  ![Register -                             ![Register -
-  Light](screenshots/register-light.png)   Dark](screenshots/register-dark.png)
+#### Light Mode
+![Login - Light Mode](screenshots/login-light.png)
 
-  -------------------------------------------------------------------------------
+#### Dark Mode
+![Login - Dark Mode](screenshots/login-dark.png)
 
-### My Bookings
+---
 
-  -------------------------------------------------------------------------------------
-  Light Mode                                  Dark Mode
-  ------------------------------------------- -----------------------------------------
-  ![My Bookings -                             ![My Bookings -
-  Light](screenshots/my-bookings-light.png)   Dark](screenshots/my-bookings-dark.png)
+### 5. Register Page
 
-  -------------------------------------------------------------------------------------
+#### Light Mode
+![Register - Light Mode](screenshots/register-light.png)
 
-### Manage Workshops
+#### Dark Mode
+![Register - Dark Mode](screenshots/register-dark.png)
 
-  ---------------------------------------------------------------------------
-  Light Mode                             Dark Mode
-  -------------------------------------- ------------------------------------
-  ![Manage -                             ![Manage -
-  Light](screenshots/manage-light.png)   Dark](screenshots/manage-dark.png)
+---
 
-  ---------------------------------------------------------------------------
+### 6. My Bookings
 
-------------------------------------------------------------------------
+#### Light Mode
+![My Bookings - Light Mode](screenshots/my-bookings-light.png)
+
+#### Dark Mode
+![My Bookings - Dark Mode](screenshots/my-bookings-dark.png)
+
+---
+
+### 7. Manage Workshops
+
+#### Light Mode
+![Manage Workshops - Light Mode](screenshots/manage-light.png)
+
+#### Dark Mode
+![Manage Workshops - Dark Mode](screenshots/manage-dark.png)
 
 **Workshoply --- Discover. Learn. Connect.**
