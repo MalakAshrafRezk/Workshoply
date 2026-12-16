@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Workshops | Workshoply</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Raleway:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/pages.css"></head>
+<body data-page="list">
+<main class="wrap">
+  <section class="page-hero">
+    <span class="eyebrow">Workshops</span>
+    <h1>Find Your Next Learning Experience</h1>
+    <p>Search, filter, and pick the workshop that fits your goals.</p>
+  </section>
+  <section class="toolbar">
+    <input id="q" type="search" placeholder="Search by title or instructor" aria-label="Search workshops">
+    <select id="sort" aria-label="Sort workshops">
+      <option value="date">Soonest first</option>
+      <option value="price">Lowest price</option>
+      <option value="seats">Most seats left</option>
+    </select>
+  </section>
+  <div id="chips" class="chips" aria-label="Filter by category"></div>
+  <p id="count" class="count" aria-live="polite"></p>
+  <div id="grid" class="grid"></div>
+</main>
+<script src="js/api.js"></script>
+<script src="js/common.js"></script>
+</body>
+</html>
