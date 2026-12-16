@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Workshoply | Discover and Book Workshops</title>
+  <!-- استدعاء خطوط جوجل المطابقة للتصميم -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Old+Standard+TT:wght@400&family=Playfair+Display:wght@600;700&family=Raleway:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Playfair+Display+SC&family=Raleway:wght@400;600;700&family=EB+Garamond:wght@400;500&display=swap" rel="stylesheet">
+  <!-- أيقونات FontAwesome للأيقونات الذهبية والسوشيال ميديا -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <script>try{var t=JSON.parse(localStorage.getItem("theme"));if(t==="dark"||t==="light")document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+
+  <!-- ================= HERO & NAVBAR ================= -->
+  <header class="hero" id="home">
+    <nav class="navbar container">
+      <a href="main.html" class="logo">Workshoply</a>
+      <ul class="nav-links">
+        <li><a href="main.html">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+        <li><a href="#footer-location">Location</a></li>
+      </ul>
+      <div class="nav-actions"><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch color theme"><i class="fa-regular fa-moon"></i></button><a href="workshops.html" class="btn-white">Explore Workshops</a></div>
+    </nav>
+
+    <div class="hero-content container">
+      <h1>Discover Workshops That Inspire Your Next Big Idea</h1>
+      <p>Learn new skills, meet inspiring people, and turn your ideas into action.</p>
+    </div>
+
+    <a href="#about" class="scroll-down"><i class="fa-solid fa-chevron-down"></i></a>
+  </header>
+
+  <!-- ================= ABOUT US ================= -->
+  <section id="about" class="about-section container">
+    <div class="experience-badge">
+      <span class="years">75+</span>
+      <span class="years-text">&nbsp;workshops<br>&nbsp;and events</span>
+    </div>
+
+    <div class="about-title">
+      <span class="subtitle">About Us</span>
+      <h2>Building Real Skills, One Workshop At&nbsp;A&nbsp;Time</h2>
+    </div>
+
+    <div class="about-desc">
+      <p>
+        We connect passionate learners with experienced professionals through engaging, hands-on workshops. From exploring new interests to developing practical skills, we create opportunities to learn, collaborate, and grow together.
+      </p>
+    </div>
+  </section>
+
+  <!-- ================= AMENITIES CARDS (4 IMAGES) ================= -->
+  <section class="cards-section container">
+    <a class="amenity-card" href="workshops.html?cat=Technology" aria-label="Browse Technology workshops" style="background-image: url('assets/gallery/tech.png');">
+      <div class="card-overlay">
+        <h3>Technology</h3>
+      </div>
+    </a>
+    <a class="amenity-card" href="workshops.html?cat=Design" aria-label="Browse Design workshops" style="background-image: url('assets/gallery/design.png');">
+      <div class="card-overlay">
+        <h3>Design</h3>
+      </div>
+    </a>
+    <a class="amenity-card" href="workshops.html?cat=Business" aria-label="Browse Business workshops" style="background-image: url('assets/gallery/business.png');">
+      <div class="card-overlay">
+        <h3>Business</h3>
+      </div>
+    </a>
+    <a class="amenity-card" href="workshops.html?cat=Creative" aria-label="Browse Creative workshops" style="background-image: url('assets/gallery/art.png');">
+      <div class="card-overlay">
+        <h3>Creative &nbsp;Skills</h3>
+      </div>
+    </a>
+  </section>
+
+  <!-- ================= WHY CHOOSE US (FEATURES GRID) ================= -->
+  <section id="services" class="features-section container">
+    <div class="features-grid">
+      <!-- العنوان كأول عنصر في الشبكة -->
+      <div class="features-header">
+        <span class="subtitle">Our Services</span>
+        <h2>Explore Workshops That Help You Learn, Grow, And Create</h2>
+      </div>
+
+            <div class="feature-item">
+        <i class="fa-solid fa-chalkboard-user feature-icon"></i>
+        <h4>Expert Mentors</h4>
+        <p>Learn directly from professionals with real industry experience.</p>
+      </div>
+
+      <div class="feature-item">
+        <i class="fa-solid fa-screwdriver-wrench feature-icon"></i>
+        <h4>Hands-on Learning</h4>
+        <p>Build skills through guided exercises and practical activities.</p>
+      </div>
+
+      <div class="feature-item">
+        <i class="fa-solid fa-calendar-days feature-icon"></i>
+        <h4>Flexible Sessions</h4>
+        <p>Choose sessions that fit your schedule and learning goals.</p>
+      </div>
+
+      <div class="feature-item">
+        <i class="fa-solid fa-award feature-icon"></i>
+        <h4>Certificates</h4>
+        <p>Receive a certificate when you successfully complete eligible workshops.</p>
+      </div>
+
+      <div class="feature-item">
+        <i class="fa-solid fa-user-group feature-icon"></i>
+        <h4>Small Groups</h4>
+        <p>Get feedback and guidance in focused, interactive groups.</p>
+      </div>
+
+      <div class="feature-item">
+        <i class="fa-solid fa-diagram-project feature-icon"></i>
+        <h4>Practical Projects</h4>
+        <p>Apply what you learn through real-world mini projects.</p>
+      </div>
+
+      <div class="feature-item">
+        <i class="fa-solid fa-briefcase feature-icon"></i>
+        <h4>Career Skills</h4>
+        <p>Develop skills that support your academic and professional journey.</p>
+      </div>
+
+      <div class="feature-item">
+        <i class="fa-solid fa-laptop feature-icon"></i>
+        <h4>Online Workshops</h4>
+        <p>Join live sessions remotely from wherever you are.</p>
+      </div>
+      <div class="feature-item">
+        <i class="fa-solid fa-user-check feature-icon"></i>
+        <h4>Verified Instructors</h4>
+        <p>Find trusted instructors and clear workshop information.</p>
+      </div>
+      <div class="feature-item">
+        <i class="fa-solid fa-people-group feature-icon"></i>
+        <h4>Community</h4>
+        <p>Meet learners with similar interests and exchange ideas.</p>
+      </div>
+      <div class="feature-item">
+        <i class="fa-solid fa-lightbulb feature-icon"></i>
+        <h4>New Topics</h4>
+        <p>Explore fresh topics across technology, business, and creativity.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ SECTION ================= -->
+  <section class="faq-section container">
+    <div class="faq-image">
+      <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=800&q=80" alt="Workshop session">
+    </div>
+
+    <div class="faq-content">
+      <span class="subtitle">Why Choose Us</span>
+      <h2>Everything You Need To Know</h2>
+
+      <div class="accordion">
+        <div class="accordion-item">
+          <button class="accordion-header" type="button" aria-expanded="false">
+            <span>What is included in a workshop?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="accordion-body">
+            <p>Workshop inclusions vary by session. Each workshop page lists the learning materials, activities, and any resources provided.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-header" type="button" aria-expanded="false">
+            <span>Do I need prior experience?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="accordion-body">
+            <p>It depends on the workshop. Each listing clearly states its level and any prerequisites.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-header" type="button" aria-expanded="false">
+            <span>Will I receive a certificate?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="accordion-body">
+            <p>Some workshops provide certificates. Check the workshop details before registering.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item active">
+          <button class="accordion-header" type="button" aria-expanded="false">
+            <span>How can I register?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="accordion-body">
+            <p>Choose a workshop, review its date and available seats, then complete the registration form.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section class="testimonials-section container">
+    <div class="section-top-bar">
+      <div>
+        <span class="subtitle">Testimonials</span>
+        <h2>What Our Participants Say</h2>
+      </div>
+      <div class="slider-arrows">
+        <button class="arrow-btn" type="button" data-slider-prev aria-label="Previous testimonials"><i class="fa-solid fa-arrow-left"></i></button>
+        <button class="arrow-btn" type="button" data-slider-next aria-label="Next testimonials"><i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </div>
+
+    <div class="testimonials-grid" id="testimonialsTrack">
+      <div class="testimonial-card">
+        <div class="client-header">
+          <div class="client-info">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Stephen">
+            <div>
+              <h4>Stephen</h4>
+              <small>Verified Guest</small>
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+          </div>
+          <span class="google-badge"><i class="fa-brands fa-google"></i></span>
+        </div>
+        <p>The workshop was practical and engaging. I left with skills I could immediately apply to my projects.</p>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="client-header">
+          <div class="client-info">
+            <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Robert">
+            <div>
+              <h4>Robert</h4>
+              <small>Verified Guest</small>
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+          </div>
+          <span class="google-badge"><i class="fa-brands fa-google"></i></span>
+        </div>
+        <p>The instructor explained complex ideas clearly, and the hands-on activities made the experience valuable.</p>
+      </div>
+    </div>
+
+    <div class="slider-dots" id="testimonialsDots" aria-label="Choose testimonials page">
+      <button class="dot active" type="button" aria-label="Testimonials page 1" aria-current="true"></button>
+      <button class="dot" type="button" aria-label="Testimonials page 2" aria-current="false"></button>
+    </div>
+  </section>
+
+  <!-- ================= SERVICES & LOCATION ================= -->
+  <section id="location" class="location-section">
+    <div class="container">
+      <span class="subtitle">Featured Workshops</span>
+      <h2>Find Your Next Learning Experience</h2>
+      <p class="location-intro">
+        Explore upcoming workshops led by experienced instructors. Find a session that matches your interests and take the next step in your learning journey.
+      </p>
+    </div>
+
+    <div class="location-showcase" id="workshopShowcase">
+      <button class="side-preview left" type="button" data-location-prev aria-label="Show previous featured workshop"></button>
+
+      <div class="main-location-card">
+        <h3 class="location-name" id="featuredWorkshopName">Loading workshops…</h3>
+        <img id="featuredWorkshopImage" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="">
+      </div>
+
+      <button class="side-preview right" type="button" data-location-next aria-label="Show next featured workshop"></button>
+    </div>
+
+    <div class="container location-bar">
+      <span class="find-label">Explore<br>Workshops</span>
+      <div class="progress-line">
+        <div class="progress-indicator" id="locationProgress"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA BANNER ================= -->
+  <section id="book" class="cta-section container">
+    <div class="cta-box">
+      <p>Ready to learn something new? Explore our workshops and reserve your place today.</p>
+      <a href="workshops.html" class="btn-white">Browse Workshops</a>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer id="contact" class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-logo">
+          <a href="main.html" class="logo dark">Workshoply</a>
+        </div>
+
+        <ul class="footer-links">
+          <li><a href="main.html">Home</a></li>
+          <li><a href="workshops.html">Workshops</a></li>
+          <li><a href="#about">About Us</a></li>
+        </ul>
+
+        <ul class="footer-links">
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="my-bookings.html">My Bookings</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+
+        <div class="footer-contact" id="footer-location">
+          <h5>Contact Info</h5>
+          <p><i class="fa-solid fa-phone"></i> 01000000000</p>
+          <p><i class="fa-solid fa-location-dot"></i> Alexandria, Egypt</p>
+        </div>
+
+        <div class="footer-emails">
+          <p><i class="fa-regular fa-envelope"></i> hello@workshoply.com</p>
+          <p><i class="fa-regular fa-envelope"></i> booking@workshoply.com</p>
+          <p><i class="fa-regular fa-envelope"></i> support@workshoply.com</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container bottom-bar">
+        <p>© 2026 Workshoply. All Rights Reserved.</p>
+        <div class="social-icons">
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
