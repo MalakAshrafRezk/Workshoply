@@ -78,7 +78,7 @@ information synchronized.
                                                         interface
                                                         integration.
 
-  7                 Menna Emad Eldin  2406248838        My Bookings and
+    7             Menna Emad Eldin  2406248838        My Bookings and
                     Anwar Abdo                          Integration &
                                                         Testing:
                                                         displaying user
