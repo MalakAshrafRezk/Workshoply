@@ -71,7 +71,7 @@ h2 {
   position: relative;
   min-height: 620px;
   background: linear-gradient(rgba(18, 20, 26, 0.55), rgba(35, 38, 45, 0.95)),
-              url('https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+              url('./assets/gallery/home.jpg') center/cover no-repeat;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -606,7 +606,7 @@ h2, .feature-item h4 { color: var(--heading); }
 .hero {
   min-height: 620px;
   background-image: linear-gradient(rgba(18,20,26,.58), rgba(18,20,26,.58)),
-    url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=2000&q=90');
+    url('./assets/gallery/home.jpg');
 }
 
 .navbar { max-width: 1280px; margin: 0 auto; padding-left: 32px; padding-right: 32px; }
